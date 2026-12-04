@@ -1,0 +1,59 @@
+
+{
+  "wallpapers": [
+    {
+      "id": 1,
+      "nome": "Tela Bugada 0",
+      "categoria": "Geral",
+      "imagem": "@Tela Bugada 0.png"
+    },
+    {
+      "id": 2,
+      "nome": "Tela Bugada 1",
+      "categoria": "Geral",
+      "imagem": "@Tela Bugada 1.png"
+    },
+    {
+      "id": 3,
+      "nome": "Tela Bugada 2",
+      "categoria": "Geral",
+      "imagem": "@Tela Bugada 2.png"
+    },
+    {
+      "id": 4,
+      "nome": "Tela Bugada 4",
+      "categoria": "Geral",
+      "imagem": "@Tela Bugada 4.png"
+    },
+    {
+      "id": 5,
+      "nome": "Tela Bugada 5",
+      "categoria": "Geral",
+      "imagem": "@Tela Bugada 5.png"
+    },
+    {
+      "id": 6,
+      "nome": "Tela Bugada 7",
+      "categoria": "Geral",
+      "imagem": "@Tela Bugada 7.png"
+    },
+    {
+      "id": 7,
+      "nome": "Tela Bugada 8",
+      "categoria": "Geral",
+      "imagem": "@Tela Bugada 8.png"
+    },
+    {
+      "id": 8,
+      "nome": "Tela Bugada 10",
+      "categoria": "Geral",
+      "imagem": "@Tela Bugada 10.jpg"
+    },
+    {
+      "id": 9,
+      "nome": "Tela Bugada 12",
+      "categoria": "Geral",
+      "imagem": "@Tela Bugada 12.jpg"
+    }
+  ]
+}
