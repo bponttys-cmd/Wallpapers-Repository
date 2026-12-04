@@ -51,9 +51,33 @@
     },
     {
       "id": 9,
-      "nome": "Tela Bugada 12",
+      "nome": "ponte madeira ceu, água natureza",
       "categoria": "Geral",
       "imagem": "@Tela Bugada 12.jpg"
+    },
+    {
+      "id": 10,
+      "nome": "Tela Bugada 12",
+      "categoria": "Geral",
+      "imagem": "ponte madeira ceu, água natureza.jpg"
+    },
+    {
+      "id": 11,
+      "nome": "verde folhas água",
+      "categoria": "Geral",
+      "imagem": "verde folhas água.jpg"
+    },
+    {
+      "id": 12,
+      "nome": "folhas terra",
+      "categoria": "Geral",
+      "imagem": "folhas terra.jpg"
+    },
+    {
+      "id": 13,
+      "nome": "Natureza",
+      "categoria": "Geral",
+      "imagem": "Natureza.jpg"
     }
   ]
 }
