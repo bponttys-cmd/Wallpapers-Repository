@@ -197,6 +197,126 @@
       "nome": "Girl painel",
       "categoria": "Girl painel",
       "imagem": "Girl painel.png"
+    },
+    {
+      "id": 34,
+      "nome": "Gotica girl 1",
+      "categoria": "Gotica girl",
+      "imagem": "Gotica girl 1.jpg"
+    },
+    {
+      "id": 35,
+      "nome": "Gotica girl 2",
+      "categoria": "Gotica girl",
+      "imagem": "Gotica girl 2.jpg"
+    },
+    {
+      "id": 36,
+      "nome": "Gotica girl 3",
+      "categoria": "Gotica girl",
+      "imagem": "Gotica girl 3.png"
+    },
+    {
+      "id": 37,
+      "nome": "Gotica girl 4",
+      "categoria": "Gotica girl",
+      "imagem": "Gotica girl 4.jpg"
+    },
+    {
+      "id": 38,
+      "nome": "Gotica girl",
+      "categoria": "Gotica girl",
+      "imagem": "Gotica girl.jpg"
+    },
+    {
+      "id": 39,
+      "nome": "Lana del rey 1",
+      "categoria": "Lana del rey",
+      "imagem": "Lana del rey 1.jpg"
+    },
+    {
+      "id": 40,
+      "nome": "Lana del rey 10",
+      "categoria": "Lana del rey",
+      "imagem": "Lana del rey 10.jpg"
+    },
+    {
+      "id": 41,
+      "nome": "Lana del rey 11",
+      "categoria": "Lana del rey",
+      "imagem": "Lana del rey 11.jpg"
+    },
+    {
+      "id": 42,
+      "nome": "Lana del rey 12",
+      "categoria": "Lana del rey",
+      "imagem": "Lana del rey 12.jpg"
+    },
+    {
+      "id": 43,
+      "nome": "Lana del rey 13",
+      "categoria": "Lana del rey",
+      "imagem": "Lana del rey 13.jpg"
+    },
+    {
+      "id": 44,
+      "nome": "Lana del rey 14",
+      "categoria": "Lana del rey",
+      "imagem": "Lana del rey 14.png"
+    },
+    {
+      "id": 45,
+      "nome": "Lana del rey 15",
+      "categoria": "Lana del rey",
+      "imagem": "Lana del rey 15.jpg"
+    },
+    {
+      "id": 46,
+      "nome": "Lana del rey 3",
+      "categoria": "Lana del rey",
+      "imagem": "Lana del rey 3.jpg"
+    },
+    {
+      "id": 47,
+      "nome": "Lana del rey 4",
+      "categoria": "Lana del rey",
+      "imagem": "Lana del rey 4.jpg"
+    },
+    {
+      "id": 48,
+      "nome": "Lana del rey 5",
+      "categoria": "Lana del rey",
+      "imagem": "Lana del rey 5.jpg"
+    },
+    {
+      "id": 49,
+      "nome": "Lana del rey 6",
+      "categoria": "Lana del rey",
+      "imagem": "Lana del rey 6.jpg"
+    },
+    {
+      "id": 50,
+      "nome": "Lana del rey 7",
+      "categoria": "Lana del rey",
+      "imagem": "Lana del rey 7.jpg"
+    },
+    {
+      "id": 51,
+      "nome": "Lana del rey 8",
+      "categoria": "Lana del rey",
+      "imagem": "Lana del rey 8.jpg"
+    },
+    {
+      "id": 52,
+      "nome": "Lana del rey 9",
+      "categoria": "Lana del rey",
+      "imagem": "Lana del rey 9.jpg"
+    },
+    {
+      "id": 53,
+      "nome": "Lana del rey",
+      "categoria": "Lana del rey",
+      "imagem": "Lana del rey.jpg"
     }
   ]
 }
